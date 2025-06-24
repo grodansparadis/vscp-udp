@@ -30,9 +30,8 @@ int main(int argc, char *argv[]) {
 #endif
   struct sockaddr_in udp_addr;
   char *eventstr = "0,20,3,,,,0:1:2:3:4:5:6:7:8:9:10:11:12:13:14:15,0,1,35";
-  // int eventstr_len = strlen(eventstr);
-  char *port = "33333"; // Default port
-  char *group = "192.168.1.7";    // Broadcast
+  char *port = "33333";            // Default port
+  char *group = "255.255.255.255"; // Broadcast
   uint8_t typeEncrypt =
       VSCP_ENCRYPTION_AES128; // Encryption type (default is AES-128)
   uint8_t key[64] = {0};      // Encryption key
@@ -50,7 +49,6 @@ int main(int argc, char *argv[]) {
 
   // Define long options
   static struct option long_options[] = {{"port", required_argument, 0, 'p'},
-                                         {"group", required_argument, 0, 'g'},
                                          {"address", required_argument, 0, 'a'},
                                          {"event", required_argument, 0, 'e'},
                                          {"encrypt", optional_argument, 0, 'x'},
@@ -249,7 +247,8 @@ int main(int argc, char *argv[]) {
 
   // Allow multiple sockets to use the same port
   int reuse = 1; // 0 = disable, 1 = enable
-  if (setsockopt(sock, SOL_SOCKET, SO_REUSEADDR, (char *) &reuse, sizeof(reuse)) < 0) {
+  if (setsockopt(sock, SOL_SOCKET, SO_REUSEADDR, (char *)&reuse,
+                 sizeof(reuse)) < 0) {
     perror("Setting SO_REUSEADDR failed");
     close(sock);
     exit(EXIT_FAILURE);

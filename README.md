@@ -39,4 +39,4 @@ cmake --build . --config Release
   * tcpdump -n udp port 9598
   * tcpdump -i eth0 -s0 -vv host 224.0.23.158
   * https://github.com/UltraMessaging/mtools
-  * 
+  * Send message "echo "hello" | nc -u 127.0.0.1 33333"
