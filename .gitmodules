@@ -1,9 +1,9 @@
 [submodule "third-party/vscp-firmware"]
-	path = third-party/vscp-firmware
+	path = third_party/vscp-firmware
 	url = https://github.com/grodansparadis/vscp-firmware.git
 [submodule "third-party/pico-sdk"]
-	path = third-party/pico-sdk
+	path = third_party/pico-sdk
 	url = https://github.com/raspberrypi/pico-sdk.git
 [submodule "third-party/WIZnet-PICO-C"]
-	path = third-party/WIZnet-PICO-C
+	path = third_party/WIZnet-PICO-C
 	url = https://github.com/WIZnet-ioNIC/WIZnet-PICO-C.git

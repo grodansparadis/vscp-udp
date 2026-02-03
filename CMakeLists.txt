@@ -9,5 +9,5 @@ add_subdirectory(listner)
 include_directories(
   .
   ..
-  ./third-party/vscp-firmware/common/
+  ./third_party/vscp-firmware/common/
 )
