@@ -7,6 +7,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- Docs: link to the documentation at the top of the README
 - Changed nmame on third party folder to be consistent with other projects (82e6b12)
 - Removed some old multicast code (86902f7)
 - First test code check in (62d4388)
